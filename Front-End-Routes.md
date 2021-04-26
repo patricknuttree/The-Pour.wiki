@@ -35,7 +35,7 @@ Front End Routes
     - GET/Whiskey/:id/update
     - PUT/Whiskey/:id/update
 
-- /variation/create
+- whiskey/:id/variation/create
   - This page will display the nav bar and the variation creation form.
     - GET/variation/create
     - POST/variation/create
